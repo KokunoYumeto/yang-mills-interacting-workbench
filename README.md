@@ -72,5 +72,7 @@ unfinished. For the S6 construction, see the [5 October status note](s6/STATUS_2
 
 ## Rights
 
-The repository has no licence file. Cited works, the source paper and the originating constructions keep their
-authors' rights; see [CONTRIBUTING.md](CONTRIBUTING.md) for what may be published here.
+Our AI-produced work in this repository (its papers, calculations, programs and records) is dedicated to the public
+domain under CC0 1.0: see [LICENSE](LICENSE). Cited works, the source paper and the originating constructions keep their
+authors' rights and are not covered by this dedication; [ATTRIBUTION.md](ATTRIBUTION.md) gives their credits, and
+[CONTRIBUTING.md](CONTRIBUTING.md) says what may be published here.
